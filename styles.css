@@ -220,8 +220,7 @@ h1 span, .section-heading h2 span, .showcase-head h2 span, .about-copy h2 span, 
 [hidden] { display: none !important; }
 .site-footer { background: #102C46; color: white; }
 .footer-main { display: grid; grid-template-columns: 1.3fr 1fr .9fr; gap: 30px; padding-block: 38px; }
-.brand-light .brand-mark { background: white; }
-.brand-light .brand-mark svg { stroke: var(--brand-deep); }
+.brand-light .brand-mark { background: #121D2B; }
 .brand-light .brand-name strong { color: #A8D7D0; }
 .footer-brand p { margin: 13px 0 0 47px; color: #BDCEDC; font-size: 10px; }
 .footer-links, .footer-social { display: grid; align-content: start; gap: 10px; color: #DBE5EC; font-size: 11px; }
