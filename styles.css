@@ -45,6 +45,7 @@ svg { display: block; }
 .eyebrow::before { content: ""; width: 7px; height: 7px; flex: 0 0 7px; border-radius: 2px; background: var(--action); }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { font-family: var(--display); letter-spacing: -.045em; }
+h1 span { color: var(--brand); }
 h1 { max-width: 620px; margin: 24px 0 22px; font-size: clamp(43px, 5.2vw, 66px); font-weight: 600; line-height: 1.04; }
 h1 span, .section-heading h2 span, .showcase-head h2 span, .about-copy h2 span, .contact-copy h2 span { color: var(--brand); }
 .hero-lead { max-width: 530px; margin-bottom: 30px; color: var(--muted); font-size: 15px; line-height: 1.85; }
