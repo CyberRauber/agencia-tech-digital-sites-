@@ -137,7 +137,7 @@ button{cursor:pointer}
 .flow-logo span{width:25px;height:25px;display:grid;place-items:center;border-radius:6px;background:#4CB7A9;color:#fff}
 .flow-sidebar>small{margin:0 0 5px;color:#9DB1C4;font:7px var(--mono);letter-spacing:.07em}
 .flow-nav{display:flex;align-items:center;gap:9px;padding:9px 8px;border-radius:4px;color:#D2DFE9;font-size:9px}
-.flow-nav span{width:18px;text-align:center;color:#83C7BD;font-size:12px}
+.flow-nav span{width:18px;display:grid;place-items:center;color:#83C7BD}.flow-nav span svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .flow-nav.active{background:#294D6F;color:white}
 .flow-profile{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:13px;border-top:1px solid rgba(255,255,255,.17)}
 .flow-profile>span{width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:#D6E6EE;color:#173653;font:600 8px var(--mono)}
