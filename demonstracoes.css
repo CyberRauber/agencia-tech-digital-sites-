@@ -9,7 +9,7 @@ button{cursor:pointer}
 .demo-header{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-inline:max(24px,calc((100% - 1080px)/2));border-bottom:1px solid var(--line);background:rgba(248,249,250,.94)}
 .demo-brand{display:flex;align-items:center;gap:10px;font:600 10px var(--display);letter-spacing:.13em}
 .demo-brand b{display:block;margin-top:3px;color:var(--blue);font-size:11px}
-.demo-brand-mark{width:34px;height:34px;display:grid;place-items:center;border-radius:8px;background:var(--blue);color:#fff;font:600 12px var(--mono);letter-spacing:-.08em}
+.demo-brand-mark{display:block;width:38px;height:38px;flex:0 0 38px;border-radius:8px;object-fit:cover;background:#121D2B}
 .back-link{color:var(--blue);font-size:11px;font-weight:700}
 .eyebrow{margin:0;color:var(--teal);font:600 9px var(--mono);letter-spacing:.1em}
 .demo-intro{padding:80px 0 42px;background:#EEF3F7;border-bottom:1px solid var(--line)}
