@@ -30,8 +30,8 @@ svg { display: block; }
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(248, 249, 250, .94); border-bottom: 1px solid var(--line); backdrop-filter: blur(14px); }
 .header-inner { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 26px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; min-width: max-content; }
-.brand-mark { width: 36px; height: 36px; display: grid; place-items: center; background: var(--brand); border-radius: 9px; }
-.brand-mark svg { width: 24px; height: 24px; fill: none; stroke: white; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.brand-mark { width: 42px; height: 42px; display: block; flex: 0 0 42px; overflow: hidden; border-radius: 8px; background: #121D2B; }
+.brand-mark img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .brand-name { font: 600 10px/1.25 var(--display); letter-spacing: .13em; }
 .brand-name strong { display: block; margin-top: 3px; color: var(--brand); font-size: 11px; letter-spacing: .16em; }
 .primary-nav { display: flex; align-items: center; gap: clamp(16px, 2.3vw, 30px); color: var(--muted); font-size: 12px; font-weight: 600; }
@@ -178,12 +178,8 @@ h1 span, .section-heading h2 span, .showcase-head h2 span, .about-copy h2 span, 
 .process-grid p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
 .about-section { padding-block: 90px; background: var(--brand-deep); color: white; }
 .about-grid { display: grid; grid-template-columns: .85fr 1fr; gap: 90px; align-items: center; }
-.about-mark { min-height: 290px; display: flex; flex-direction: column; justify-content: space-between; padding: 23px; border: 1px solid rgba(255,255,255,.27); background: rgba(255,255,255,.04); }
-.about-code { color: #B7C9D8; font: 9px var(--mono); letter-spacing: .1em; }
-.about-mark strong { font: 700 clamp(65px, 8vw, 105px)/.9 var(--display); letter-spacing: -.1em; }
-.about-mark strong span { color: #54C6BA; }
-.about-line { width: 100%; height: 1px; background: rgba(255,255,255,.24); }
-.about-mark small { color: #C2D1DE; font: 8px var(--mono); letter-spacing: .1em; }
+.about-mark { min-height: 0; display: flex; align-items: center; justify-content: center; padding: 0; border: 0; background: transparent; }
+.about-brand-banner { display: block; width: 100%; height: auto; border-radius: 4px; }
 .about-copy .eyebrow { color: #BBD4E8; }
 .about-copy .eyebrow::before { background: #54C6BA; }
 .about-copy h2 { margin-bottom: 22px; }
