@@ -273,7 +273,7 @@
           </div>
         </div>
 
-        <form class="contact-form" id="brief">
+        <form class="contact-form" id="brief" method="post">
           <div class="form-heading"><span>01 — NOVO PROJETO</span><strong>Conte um pouco sobre sua ideia.</strong></div>
           <label for="nome">Seu nome</label>
           <input id="nome" name="nome" autocomplete="name" placeholder="Como podemos chamar você?" required>
@@ -298,6 +298,7 @@
           <p class="form-feedback" id="feedback" aria-live="polite">O WhatsApp será aberto com a mensagem pronta. Você ainda precisará revisar e tocar em enviar no aplicativo.</p>
           <a class="form-fallback" id="whatsapp-fallback" href="https://wa.me/5549999533569" target="_blank" rel="noopener noreferrer" hidden>Não abriu? Clique para continuar no WhatsApp ↗</a>
         </form>
+        <noscript><p class="form-feedback">Para iniciar o contato sem JavaScript, use o botão flutuante do WhatsApp. O formulário depende de JavaScript para montar a mensagem com segurança.</p></noscript>
       </div>
     </section>
   </main>
