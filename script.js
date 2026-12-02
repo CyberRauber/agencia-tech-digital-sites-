@@ -30,6 +30,6 @@ form?.addEventListener("submit",e=>{
     `Solução: ${d.get("servico")}`,
     `Ideia: ${d.get("mensagem")||"Gostaria de entender as possibilidades."}`
   ].join("\n");
-  const whatsappUrl="https://wa.me/554999953569?text="+encodeURIComponent(msg);
+  const whatsappUrl="https://wa.me/5549999533569?text="+encodeURIComponent(msg);
   window.open(whatsappUrl,"_blank","noopener,noreferrer");
 });
